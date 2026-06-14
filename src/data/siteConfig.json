@@ -1,0 +1,25 @@
+{
+  "siteTitle": "Satheesh A | Data Analyst",
+  "metaDescription": "Premium JSON-driven developer portfolio of Satheesh A, Full Stack Developer and MCA Graduate specializing in React.js, Python and modern web applications.",
+  "navigation": [
+    { "label": "Home", "href": "#home" },
+    { "label": "About", "href": "#about" },
+    { "label": "Skills", "href": "#skills" },
+    { "label": "Experience", "href": "#experience" },
+    { "label": "Projects", "href": "#projects" },
+    { "label": "Achievements", "href": "#achievements" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "theme": {
+    "primaryColorHex": "#4F46E5",
+    "secondaryColorHex": "#06B6D4",
+    "accentColorHex": "#8B5CF6",
+    "gradientText": "from-indigo-500 via-purple-500 to-cyan-500"
+  },
+  "footer": {
+    "message": "",
+    "copyright": "© 2026 Satheesh A. All Rights Reserved."
+  },
+  "contactHeading": "Let's Build Something Amazing Together",
+  "contactDescription": "Whether you're looking for a developer, have a project idea, or simply want to connect, feel free to reach out. I'm always open to discussing new opportunities and exciting collaborations."
+}

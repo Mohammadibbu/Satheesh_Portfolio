@@ -1,0 +1,18 @@
+[
+  {
+    "id": "ach-1",
+    "title": "Front-End Development Certification",
+    "issuer": "Great Learning",
+    "completion": "January 2023",
+    "description": "Learned modern frontend development concepts including HTML and CSS.",
+    "certificateLink": "https://drive.google.com/file/d/1mfWm-lZi6cC-tDnoLYYmOHjpEmp8LfvY/view"
+  },
+  {
+    "id": "ach-2",
+    "title": "UI/UX Hands-On Workshop",
+    "issuer": "Skill Dragon",
+    "completion": "May 2024",
+    "description": "Completed practical training on user interface interface design, user experience principles, wireframing, and design thinking methodologies.",
+    "certificateLink": "https://drive.google.com/file/d/1-UIUX-CERTIFICATE-EXAMPLE/view"
+  }
+]

@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-primary: #4F46E5;
+  --color-secondary: #06B6D4;
+  --color-accent: #8B5CF6;
+  
+  --color-bg-base: #FFFFFF;
+  --color-bg-section: #F8FAFC;
+  --color-border-subtle: #E2E8F0;
+  
+  --color-text-primary: #0F172A;
+  --color-text-secondary: #475569;
+}
+
+@layer utilities {
+  .hero-title-size {
+    font-size: clamp(2.5rem, 6vw, 4.5rem); /* roughly 72px on large screens */
+    line-height: 1.1;
+  }
+  
+  .section-title-size {
+    font-size: clamp(2rem, 4vw, 3rem); /* roughly 48px on large screens */
+    line-height: 1.2;
+  }
+
+  /* Glassmorphism Classes */
+  .glass-nav {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+  }
+
+  .glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(226, 232, 240, 0.7);
+  }
+
+  .glass-card-hover {
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .glass-card-hover:hover {
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, 0.95);
+    border-color: rgba(79, 70, 229, 0.3);
+    box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.05);
+  }
+
+  .glass-pill {
+    background: rgba(241, 245, 249, 0.8);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+  }
+  
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}
+
+/* Custom smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-base);
+  color: var(--color-text-primary);
+  overflow-x: hidden;
+}
+
+/* Selection Theme */
+::selection {
+  background-color: rgba(79, 70, 229, 0.15);
+  color: #4F46E5;
+}
+
+/* Scroll Progress Bar */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(to right, #4F46E5, #8B5CF6, #06B6D4);
+  transform-origin: 0%;
+  z-index: 100;
+}
+
+/* Animated Blob elements */
+@keyframes blob-float {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.95);
+  }
+}
+
+.animate-blob-slow-1 {
+  animation: blob-float 20s infinite alternate ease-in-out;
+}
+
+.animate-blob-slow-2 {
+  animation: blob-float 25s infinite alternate-reverse ease-in-out;
+  animation-delay: 2s;
+}
+
+.animate-blob-slow-3 {
+  animation: blob-float 18s infinite alternate ease-in-out;
+  animation-delay: 4s;
+}

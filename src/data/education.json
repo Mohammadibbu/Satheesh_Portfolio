@@ -1,0 +1,30 @@
+[
+  {
+    "id": "edu-mca",
+    "degree": "Master of Computer Applications",
+    "shortForm": "MCA",
+    "institution": "Sri Muthukumaran Institute of Technology",
+    "duration": "2023 – 2025",
+    "cgpa": "8.7",
+    "description": "Developed advanced knowledge in software engineering, databases, web technologies, artificial intelligence, and application development.",
+    "highlights": [
+      "Specialized in Advanced Web Technologies and Software Engineering Design",
+      "Completed hands-on practical courses in Python Programming & RDBMS",
+      "8.7/10 Cumulative Grade Point Average"
+    ]
+  },
+  {
+    "id": "edu-bca",
+    "degree": "Bachelor of Computer Applications",
+    "shortForm": "BCA",
+    "institution": "Apollo Arts and Science College",
+    "duration": "2020 – 2023",
+    "cgpa": "8.7",
+    "description": "Built strong foundations in programming, data structures, computer fundamentals, and web development technologies.",
+    "highlights": [
+      "Acquired deep understanding of OOPs, C++, Java, and Data Structures",
+      "Designed client-side responsive elements for visual software design",
+      "Consistent academic performer (8.7/10 CGPA)"
+    ]
+  }
+]

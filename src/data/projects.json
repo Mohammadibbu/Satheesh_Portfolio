@@ -1,0 +1,72 @@
+[
+  {
+    "id": "traffic-optimization",
+    "title": "Intelligent Traffic Signal Optimization",
+    "category": "AI",
+    "description": "Developed a real-time intelligent traffic management system that dynamically adjusts signal timings based on vehicle density and traffic flow.",
+    "longDescription": "This project aims to solve structural gridlock in high-density urban areas. By utilizing real-time cameras, the system estimates the quantity of stationary vehicles in all lanes and dynamically allocates green-light cycles to optimize aggregate flow, rather than relying on standard pre-set interval systems.",
+    "features": [
+      "Vehicle detection using state-of-the-art YOLOv8 deep learning",
+      "Dynamic traffic light timer adjustments based on real-time density metrics",
+      "Automated lane-by-lane traffic queue analysis and bottleneck reporting",
+      "Interactive monitoring dashboard built using Python and data plotting utilities"
+    ],
+    "technologies": [
+      "Python",
+      "OpenCV",
+      "YOLOv8",
+      "NumPy",
+      "Pandas",
+      "Matplotlib",
+      "Jupyter Notebook"
+    ],
+    "liveUrl": "#",
+    "githubUrl": "#",
+    "image": "https://www.azoai.com/images/Article_Images/ImageForArticle_142_17030224553456456.png",
+    "highlights": [
+      "Reduced manual traffic management requirements",
+      "Improved traffic flow efficiency at complex intersections by up to 35%",
+      "Demonstrated robust integration of computer vision in civic engineering"
+    ]
+  },
+
+  {
+    "id": "personal-portfolio",
+    "title": "Personal Portfolio Website",
+    "category": "Frontend Development",
+    "description": "A modern and responsive personal portfolio website designed to showcase my skills, projects, education, and professional journey as a Data Analyst.",
+
+    "longDescription": "Developed a professional portfolio website using React.js and Tailwind CSS to create a visually appealing and user-friendly experience. The portfolio highlights my technical skills, academic background, projects, certifications, and contact information. Built with a focus on performance, responsiveness, and modern UI design principles.",
+
+    "features": [
+      "Fully responsive design optimized for desktop, tablet, and mobile devices",
+      "Interactive project showcase with detailed project information",
+      "Smooth scrolling navigation and modern UI animations",
+      "Dynamic skills, education, and experience sections",
+      "Integrated contact section with social media links",
+      "Clean and accessible user interface"
+    ],
+
+    "technologies": [
+      "React.js",
+      "JavaScript",
+      "Tailwind CSS",
+      "HTML5",
+      "CSS3",
+      "Git",
+      "Vite"
+    ],
+
+    "liveUrl": "#",
+    "githubUrl": "#",
+
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80",
+
+    "highlights": [
+      "Modern and professional portfolio design",
+      "Responsive layout with optimized performance",
+      "Built using React component architecture",
+      "Custom styling with Tailwind CSS"
+    ]
+  }
+]

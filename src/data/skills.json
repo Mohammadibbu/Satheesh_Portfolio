@@ -1,0 +1,50 @@
+[
+  {
+    "category": "Frontend",
+    "skills": [
+      { "name": "HTML5", "icon": "Code2", "level": "Expert" },
+      { "name": "CSS3", "icon": "Palette", "level": "Expert" },
+      { "name": "JavaScript", "icon": "Cpu", "level": "Advanced" },
+      { "name": "React.js", "icon": "Atom", "level": "Advanced" },
+      { "name": "Tailwind CSS", "icon": "Flame", "level": "Advanced" },
+      { "name": "Responsive Design", "icon": "Smartphone", "level": "Advanced" }
+    ]
+  },
+  {
+    "category": "Backend",
+    "skills": [
+      { "name": "Node.js", "icon": "Server", "level": "Intermediate" },
+      { "name": "Express.js", "icon": "Cpu", "level": "Intermediate" }
+    ]
+  },
+  {
+    "category": "Programming",
+    "skills": [
+      { "name": "Python", "icon": "Workflow", "level": "Advanced" },
+      { "name": "JavaScript", "icon": "Cpu", "level": "Advanced" }
+    ]
+  },
+  {
+    "category": "Database",
+    "skills": [
+      { "name": "SQL", "icon": "Database", "level": "Advanced" }
+    ]
+  },
+  {
+    "category": "Tools",
+    "skills": [
+      { "name": "Git", "icon": "GitBranch", "level": "Advanced" },
+      { "name": "GitHub", "icon": "Github", "level": "Advanced" },
+      { "name": "VS Code", "icon": "Laptop", "level": "Expert" }
+    ]
+  },
+  {
+    "category": "Concepts",
+    "skills": [
+      { "name": "Object-Oriented Programming", "icon": "Box", "level": "Advanced" },
+      { "name": "UI/UX Fundamentals", "icon": "Layers", "level": "Advanced" },
+      { "name": "REST APIs", "icon": "Globe", "level": "Advanced" },
+      { "name": "Problem Solving", "icon": "Search", "level": "Expert" }
+    ]
+  }
+]

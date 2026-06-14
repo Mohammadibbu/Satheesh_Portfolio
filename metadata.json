@@ -1,0 +1,8 @@
+{
+  "name": "Developer Portfolio",
+  "description": "A premium, JSON-driven developer portfolio website showcasing academic work, professional skills, internships, and certification achievements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

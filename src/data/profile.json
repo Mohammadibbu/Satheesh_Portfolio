@@ -1,0 +1,68 @@
+{
+  "name": "Satheesh A",
+  "location": "Chennai, India",
+  "phone": "+91 8220563861",
+  "email": "satheeshariputhiran7201@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/satheesh-a-314694305",
+  "github": "https://github.com/Satheesh7201",
+
+  "role": "Data Analyst",
+
+  "tagline": "Transforming data into actionable insights through analytics, visualization, and data-driven decision-making.",
+
+  "heroTitle": "Hi, I'm Satheesh",
+
+  "heroSubtitle": "Data Analyst passionate about transforming data into actionable insights and solving real-world business problems through analytics.",
+
+  "description": "MCA Graduate with strong foundations in Data Analysis, Python, SQL, Excel, Power BI, and Data Visualization. Skilled in collecting, cleaning, and analyzing data to identify trends, support decision-making, and drive business growth. Passionate about turning complex datasets into meaningful insights through dashboards, reports, and statistical analysis. Always eager to learn new analytical techniques, tools, and technologies while contributing to data-driven projects and organizational success.",
+
+  "resumeLink": "https://drive.google.com/file/d/16Edc7LN4t7qLoOcdteF6yEZq9I3wTL6_/view",
+
+  "profileImage": "./assets/Img/image.png",
+
+  "careerObjective": "As a passionate and dedicated Data Analyst, my goal is to leverage data to uncover valuable insights, support strategic decision-making, and drive business growth. I aim to work in a collaborative environment where I can apply my analytical skills, solve real-world challenges, and contribute to impactful data-driven solutions while continuously learning and enhancing my expertise.",
+
+  "aboutText": "I am a Data Analyst with an MCA degree and a passion for turning data into actionable insights. Skilled in Python, SQL, Excel, Power BI, and data visualization, I enjoy analyzing complex datasets, identifying trends, and creating dashboards that support strategic decision-making. I am committed to continuous learning and leveraging data to solve real-world business problems while contributing to impactful, data-driven projects.",
+
+  "quickFacts": [
+    {
+      "icon": "GraduationCap",
+      "label": "Degree",
+      "value": "MCA Graduate (8.7 CGPA)"
+    },
+    {
+      "icon": "BarChart3",
+      "label": "Focus",
+      "value": "Data Analytics & Business Intelligence"
+    },
+    {
+      "icon": "MapPin",
+      "label": "Location",
+      "value": "Chennai, India"
+    },
+    {
+      "icon": "Briefcase",
+      "label": "Availability",
+      "value": "Open for Data Analyst Roles"
+    }
+  ],
+
+  "statistics": [
+    {
+      "value": "MCA",
+      "label": "Graduate"
+    },
+    {
+      "value": "5+",
+      "label": "Analytics Projects"
+    },
+    {
+      "value": "Intern",
+      "label": "Data Analyst"
+    },
+    {
+      "value": "Python",
+      "label": "Core Skills"
+    }
+  ]
+}
